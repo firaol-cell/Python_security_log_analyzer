@@ -1,0 +1,9 @@
+===== SECURITY ANALYSIS REPORT =====
+Generated: 2026-12-03 15:46:36.024282
+
+---- IP ADDRESS SUMMARY ----
+192.168.1.10: 4 failed attempts
+10.0.0.5: 2 failed attempts
+
+---- SUSPICIOUS ACTIVITY ----
+ALERT: 192.168.1.10 made 4 failed attempts
